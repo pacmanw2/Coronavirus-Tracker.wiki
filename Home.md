@@ -1,5 +1,6 @@
-Welcome to the Coronavirus-Tracker wiki!
-[http://138.68.11.34:8090/](Coronavirus Tracker)
+### Welcome to the Coronavirus-Tracker wiki! <br> 
+Click below to view the app. <br>
+[Coronavirus Tracker](http://138.68.11.34:8090/)
 
 # Reported Cases
 ![](https://github.com/pacmanw2/Coronavirus-Tracker/blob/master/wiki-images/confirmed_page.png)
