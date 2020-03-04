@@ -3,8 +3,8 @@ Welcome to the Coronavirus-Tracker wiki!
 # Reported Cases
 ![](https://github.com/pacmanw2/Coronavirus-Tracker/blob/master/wiki-images/confirmed_page.png)
 
-#Reported Recoveries
+# Reported Recoveries
 ![](https://github.com/pacmanw2/Coronavirus-Tracker/blob/master/wiki-images/recovered_page.png)
 
-#Reported Deaths
+# Reported Deaths
 ![](https://github.com/pacmanw2/Coronavirus-Tracker/blob/master/wiki-images/deaths_page.png)
